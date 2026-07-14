@@ -1,0 +1,1 @@
+Binders are books that can be right clicked to access custom inventories. These inventories can only store paper (so cards/packs/vanilla paper) they are made primarily to store your cards. Use at your own risk but they should be pretty idiot prof (just don't like alt f-4 while in one or something dumb like that).
