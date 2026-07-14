@@ -1,6 +1,6 @@
 Welcome to the MineCards wiki!
 
-This plugin in on it's own does nothing (which is a good thing!) :). Fortunately I have included some base sets (mining set and nether set). These are great to look at for example but also what I use on my server that I made this plugin for.
+This plugin in on it's own does nothing (which is a good thing!) :). Fortunately I have included some base sets (mining set, nether set, and farming set). These are great to look at for example but also what I use on my server that I made this plugin for.
 
 # basic usage
 There are two main commands:
