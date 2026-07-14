@@ -1,10 +1,10 @@
-Making a set is quite trivial, I have tried my best to make this as user friendly as possible. When reading through this remember I have examples in this very repo (I will link them when I merge to main). 
+Making a set is quite trivial, I have tried my best to make this as user friendly as possible. When reading through this remember I have examples in this [very repo](https://github.com/cheech108/MineCards/tree/master/src/example%20packs). 
 
 # anatomy of a card/pack
 Cards and Pack in the game are just pieces of paper. They have custom data attached to them. Cards have custom-model-data attached to them for resource packs and packs have nbt attached so that the plugin can "open" them.
 
 # Parameters
-This file contains all the parameters that a pack could have, if it has a star in front of it, it's required. This is case-sensitive (I think atleast).
+This file contains all the parameters that a pack could have, if it has a star in front of it, it's required. This is case-sensitive (I think at least).
 
 ## Main Pack
 - *DisplayName: How the pack is displayed.
