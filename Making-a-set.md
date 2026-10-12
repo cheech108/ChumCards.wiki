@@ -25,3 +25,6 @@ This is where the cards go, a pack can hold infinitely many of these. It's reall
 - *color: The color this will show up in game as.
 - *weight: The weight of the rarity, think of the weight as tickets to a raffle, all the tickets get added together and one is pulled. (EX common: 3, rare: 1, there is a 3/4 chance common is picked and a 1/4 chance rare is picked.).
 - *drops: A string list of every card in this rarity. When this rarity gets selected one of these will be picked at random.
+
+# If you make a pack
+If you actually got this far thank you! I am hopeful this was helpful and you can use this plugin. If you have any questions or made a pack send it to me on Discord (cheech108). I would love to see people using this plugin :)
